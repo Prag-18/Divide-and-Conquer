@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Divide &amp; Conquer — Algorithm Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- ── Header ─────────────────────────────────────────── -->
+  <header>
+    <div class="logo">
+      <h1>Divide &amp; Conquer</h1>
+      <span class="logo-sep">|</span>
+      <span class="logo-sub">Algorithm Visualizer</span>
+    </div>
+    <span class="header-tag">8 Algorithms</span>
+  </header>
+
+  <div class="layout">
+
+    <!-- ── Sidebar ────────────────────────────────────────── -->
+    <aside class="sidebar">
+      <div class="sidebar-section-title">Algorithms</div>
+      <div id="algoList"></div>
+    </aside>
+
+    <!-- ── Main Panel ─────────────────────────────────────── -->
+    <main class="main">
+
+      <!-- Algorithm title + complexity -->
+      <div class="algo-header" id="algoHeader"></div>
+
+      <!-- Playback controls -->
+      <div class="control-bar" id="controlBar"></div>
+
+      <!-- Visualization + step info -->
+      <div class="viz-area">
+        <div class="canvas-wrapper" id="canvasWrapper"></div>
+        <div class="step-panel" id="stepPanel">
+          <div class="step-panel-top">
+            <span class="step-num"></span>
+            <span class="step-headline" style="color:var(--muted)">
+              Select an algorithm and press Play or Step →
+            </span>
+          </div>
+        </div>
+      </div>
+
+    </main>
+
+  </div>
+</div>
+
+<script src="algorithms/mergesort.js"></script>
+<script src="algorithms/quicksort.js"></script>
+<script src="algorithms/matrixMultiplication.js"></script>
+<script src="algorithms/strassen.js"></script>
+<script src="algorithms/minmax.js"></script>
+<script src="algorithms/largestSubarray.js"></script>
+<script src="algorithms/closestPair.js"></script>
+<script src="algorithms/convexHull.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
